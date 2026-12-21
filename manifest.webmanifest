@@ -1,6 +1,6 @@
 {
-  "name": "Lumi",
-  "short_name": "Lumi",
+  "name": "Daily",
+  "short_name": "Daily",
   "description": "Organização pessoal: agenda, tarefas, rotina, finanças, notas e biblioteca.",
   "lang": "pt-BR",
   "start_url": "./",
